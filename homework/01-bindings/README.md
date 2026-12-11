@@ -309,7 +309,7 @@ python -m pytest tests -q
 ```bash
 hw_root="$PWD"
 hw_receiver=$(mktemp -d)
-python3.13 -m venv "$hw_receiver/venv"
+python3 -m venv "$hw_receiver/venv"
 env -u PYTHONPATH "$hw_receiver/venv/bin/python" -m pip install \
   pytest==9.1.1 "$hw_root"/starter/dist/*.whl
 cp -R tests student_tests "$hw_receiver/"
